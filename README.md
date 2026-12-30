@@ -20,6 +20,9 @@ SOC Analyst home lab built to practice detection, investigation, and documentati
 - `screenshots/` - Evidence and walkthroughs
 - `reports/` - Investigation reports
 
+## Completed Labs
+- [Lab 01: Nmap Service Scan](notes/01-nmap-service-scan.md) - 23 open ports, risk analysis, screenshot evidence
+
 ## Status
 In progress. Updated as I complete each lab exercise.
 
