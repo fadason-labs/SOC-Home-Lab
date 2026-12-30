@@ -39,3 +39,6 @@ A single host exposing 23 services massively increases attack surface. In produc
 
 ## Status
 Completed. Next: investigate one service in depth and document detection.
+
+## Evidence
+![Nmap service scan](../screenshots/image.jpg)
